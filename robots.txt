@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://armyvyapassage.github.io/tarkov-spt-manager-2/sitemap.xml
